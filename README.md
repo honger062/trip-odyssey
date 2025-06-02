@@ -179,6 +179,7 @@
 - backend/src/main/resources/sql/schema.sql 실행
 
 4. **데이터 삽입**
+- **수정 사항** : 백엔드 서버를 켜고, backend/src/main/resources/sql/dummy_signup_request.py 를 먼저 실행할 것! 
 - backend/src/main/resources/sql/attraction_data.sql, dummy_data.sql 실행
 
 ### ✅ 환경 변수 설정
